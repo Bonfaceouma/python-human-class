@@ -11,7 +11,7 @@ class Human ():
         for i in range(3):
            human_hobby = input('type your three hobies please :')
            self.human_hobies.append(human_hobby) 
-        self.save_human_hobies() 
+        self.print_human_hobies() 
 
     def print_human_hobies(self):
        # del self.human_hobies[1]  
