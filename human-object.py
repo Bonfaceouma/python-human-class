@@ -13,7 +13,7 @@ class Human ():
            self.human_hobies.append(human_hobby) 
         self.save_human_hobies() 
 
-    def save_human_hobies(self):
+    def print_human_hobies(self):
        # del self.human_hobies[1]  
        print(self.human_hobies)  
          
