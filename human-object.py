@@ -8,7 +8,7 @@ class Human ():
         self.name = human_name 
 
     def get_human_hobbies(self):
-        for i in range(3):
+        for i in range(1,3):
            human_hobby = input('type your three hobies please :')
            self.human_hobies.append(human_hobby) 
         self.print_human_hobies() 
